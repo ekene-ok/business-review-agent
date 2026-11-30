@@ -11,7 +11,10 @@ Every week, someone spends hours turning a table of metrics into a short review 
 - **It never invents numbers.** None of the 60 drafts contained a figure the data didn't support
 - **It explains where a change came from.** In the sample week, it traced an 18% rise in lost revenue to one customer group and suggested the exact follow-up
 
-![The agent catches every problem of 30% or more](charts/01_detection_by_size.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_detection_by_size_dark.png">
+  <img alt="The agent catches every problem of 30% or more" src="charts/01_detection_by_size.png">
+</picture>
 
 **How to read it:** each bar is a size of planted problem. Small changes look like normal week-to-week noise, so the agent leaves them alone; from 30% up, it catches every one.
 

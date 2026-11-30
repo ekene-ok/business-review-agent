@@ -21,5 +21,6 @@ ax.set_xlabel("Size of the planted drop or spike", color=b.MUTED, fontsize=9.5)
 b.titles(fig, "The agent catches every problem of 30% or more",
          "Test weeks with a planted problem that the agent flagged. Smaller changes look like normal noise")
 b.credit(fig, "Evaluation harness, 60 generated scenarios")
+b.note(ax, -0.31, 95, "Small swings are left alone on purpose")
 b.save(fig, OUT / "01_detection_by_size.png")
 print("Chart saved to charts/")
